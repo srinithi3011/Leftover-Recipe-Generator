@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Curd Rice",
+    "ingredients": ["rice", "curd", "salt"],
+    "steps": "Mix curd and cooked rice. Add salt. Serve chilled."
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": ["rice", "onion", "carrot", "soy sauce"],
+    "steps": "Fry vegetables, add rice, soy sauce and mix well."
+  },
+  {
+    "name": "Bread Upma",
+    "ingredients": ["bread", "onion", "tomato", "chili"],
+    "steps": "Fry chopped bread with onion, tomato, and chili."
+  }
+]
