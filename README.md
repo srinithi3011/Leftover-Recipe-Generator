@@ -1,31 +1,35 @@
-# Leftover Recipe Web App
+# Leftover Recipe Web App\
 
-A simple Flask app that lets users search recipes by ingredients and shows YouTube video links.
+A Flask-based web application that helps users discover recipes using the ingredients they already have at home. Instead of letting leftover ingredients go to waste, users simply enter available ingredients and receive matching recipes along with cooking instructions and optional YouTube video suggestions.
 
-## Run Locally
+# Try it once
 
-```bash
-pip install -r requirements.txt
-python app.py
-```
+https://leftover-recipe-generator.onrender.com/
 
-Then open `http://127.0.0.1:5000`.
+# Deploy
 
-## Deploy
+This app is ready for deployment to Render platform
 
-This app is ready for deployment to platforms like Render, Railway, or Heroku.
+# Tech Stack
 
-### Example: Render
-1. Push this repository to GitHub.
-2. Create a new Web Service on Render.
-3. Connect your GitHub repo.
-4. Use `pip install -r requirements.txt` as the build command.
-5. Use `gunicorn --bind 0.0.0.0:$PORT app:app` as the start command.
+Python
+Flask
+HTML
+JSON
+YouTube Search Python
 
-### Example: Heroku
-```bash
-heroku create
-git push heroku main
-```
+# Features
+🥗 Find recipes using available ingredients
+🔍 Simple ingredient-based recipe search
+📖 Step-by-step cooking instructions
+🎥 YouTube recipe video recommendations
+🌐 Clean and easy-to-use web interface
+📂 Recipe database stored in JSON format
 
-The app uses `Procfile` to start Gunicorn in production.
+# How It Works
+
+Enter available ingredients.
+Click Find Recipes.
+View matching recipes.
+Read cooking steps.
+Watch the recommended YouTube recipe video (if available).
