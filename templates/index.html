@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Leftover Recipe Generator</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo"></span>
+        <div>
+          <div class="title">Leftover Recipe Generator</div>
+          <div class="subtitle">Turn scraps into delicious meals</div>
+        </div>
+      </div>
+      <div class="muted">Recipes: {{ recipes|length if recipes is defined else '100+' }}</div>
+    </header>
+
+    <section class="hero">
+      <h1 style="margin:0 0 8px 0">Find recipes from what you have</h1>
+      <p class="muted" style="margin-top:0">Enter ingredients separated by commas — e.g. <em>rice, curd, onion</em></p>
+
+      <form action="/get_recipe" method="get" class="search-row">
+        <input class="search-input" type="text" name="ingredients" placeholder="e.g. rice, curd, onion" required>
+        <button class="search-btn" type="submit">Find Recipes</button>
+      </form>
+    </section>
+
+    <div class="footer">Built fast — refresh results after searching.</div>
+  </div>
+</body>
+</html>

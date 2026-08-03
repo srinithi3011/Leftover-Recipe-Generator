@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa6b2;
+  --accent:#ff7a59;
+  --glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,#071024 0%, #07172a 100%);
+  color:#e6eef6;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{max-width:1000px;margin:36px auto;padding:0 20px}
+.site-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffa46b);display:inline-block}
+.title{font-weight:700;font-size:20px}
+.subtitle{color:var(--muted);font-size:13px}
+
+.hero{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:12px;padding:28px;margin-bottom:20px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+.search-row{display:flex;gap:12px;align-items:center}
+.search-input{flex:1;padding:14px 16px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:inherit;font-size:16px}
+.search-btn{background:var(--accent);border:none;color:#08111a;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer}
+.muted{color:var(--muted);font-size:13px}
+
+.results-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 24px rgba(2,6,23,0.6)}
+.card h2{margin:0 0 6px 0;font-size:18px}
+.card p{margin:6px 0;color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tag{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+.video-container{position:relative;padding-bottom:56.25%;height:0;margin-top:12px}
+.video-container iframe{position:absolute;top:0;left:0;width:100%;height:100%;border-radius:8px}
+
+.footer{margin:28px 0;text-align:center;color:var(--muted);font-size:13px}
+
+@media (max-width:520px){
+  .search-row{flex-direction:column}
+  .search-btn{width:100%}
+}

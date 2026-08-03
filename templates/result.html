@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Recipes Found</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header" style="margin-bottom:12px">
+      <div class="brand">
+        <span class="logo"></span>
+        <div>
+          <div class="title">Search results</div>
+          <div class="subtitle">Results for: <strong>{{ ', '.join(user_ingredients) }}</strong></div>
+        </div>
+      </div>
+      <div><a href="/" class="muted">🔁 New search</a></div>
+    </header>
+
+    {% if recipes %}
+      <div class="results-grid">
+        {% for recipe in recipes %}
+          <article class="card">
+            <h2>{{ recipe.name }}</h2>
+            <p><strong>Ingredients:</strong> {{ recipe.ingredients | join(', ') }}</p>
+            <p><strong>Steps:</strong> {{ recipe.steps }}</p>
+            <p><em>Matches: {{ recipe._match_count }} of {{ recipe._total_ings }} ingredients</em></p>
+
+            {% if recipe.youtube_id %}
+              <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/{{ recipe.youtube_id }}" frameborder="0" allowfullscreen></iframe>
+              </div>
+              <p style="margin-top:8px"><strong>Video:</strong> <a href="https://youtu.be/{{ recipe.youtube_id }}" target="_blank">https://youtu.be/{{ recipe.youtube_id }}</a></p>
+            {% else %}
+              <p><strong>Video:</strong> <a href="https://www.youtube.com/results?search_query={{ recipe.name | replace(' ', '+') }}+recipe" target="_blank">Search YouTube for "{{ recipe.name }} recipe"</a></p>
+            {% endif %}
+
+            <div class="tags">
+              {% for ing in recipe.ingredients %}
+                <span class="tag">{{ ing }}</span>
+              {% endfor %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="card">
+        <h2>No matching recipe found 😥</h2>
+        <p class="muted">Try broader ingredient keywords or fewer items.</p>
+      </div>
+    {% endif %}
+
+    <div class="footer">Want richer results? Add your favorite recipes to <a href="/" style="color:var(--accent)">recipes.json</a>.</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,931 @@
+[
+  {
+    "name": "Curd Rice",
+    "ingredients": [
+      "rice",
+      "curd",
+      "salt"
+    ],
+    "steps": "Mix curd and cooked rice. Add salt. Serve chilled."
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": [
+      "rice",
+      "onion",
+      "carrot",
+      "soy sauce"
+    ],
+    "steps": "Fry vegetables, add rice, soy sauce and mix well."
+  },
+  {
+    "name": "Bread Upma",
+    "ingredients": [
+      "bread",
+      "onion",
+      "tomato",
+      "chili"
+    ],
+    "steps": "Fry chopped bread with onion, tomato, and chili."
+  },
+  {
+    "name": "Egg Toast",
+    "ingredients": [
+      "bread",
+      "egg",
+      "salt",
+      "pepper"
+    ],
+    "steps": "Whisk egg, dip bread, fry until golden."
+  },
+  {
+    "name": "Potato Curry",
+    "ingredients": [
+      "potato",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "steps": "Cook potatoes with sautéed onion and tomato and spices."
+  },
+  {
+    "name": "Tomato Soup",
+    "ingredients": [
+      "tomato",
+      "onion",
+      "garlic",
+      "salt"
+    ],
+    "steps": "Simmer tomatoes with aromatics and blend until smooth."
+  },
+  {
+    "name": "Pasta Aglio e Olio",
+    "ingredients": [
+      "pasta",
+      "garlic",
+      "olive oil",
+      "chili flakes"
+    ],
+    "steps": "Toss cooked pasta with garlic, olive oil and chili."
+  },
+  {
+    "name": "Cheese Omelette",
+    "ingredients": [
+      "egg",
+      "cheese",
+      "salt",
+      "pepper"
+    ],
+    "steps": "Beat eggs, pour in pan, add cheese, fold and serve."
+  },
+  {
+    "name": "Vegetable Stir Fry",
+    "ingredients": [
+      "carrot",
+      "broccoli",
+      "soy sauce",
+      "garlic"
+    ],
+    "steps": "Stir fry vegetables with garlic and soy sauce."
+  },
+  {
+    "name": "Grilled Cheese",
+    "ingredients": [
+      "bread",
+      "cheese",
+      "butter"
+    ],
+    "steps": "Butter bread, add cheese, grill until melted."
+  },
+  {
+    "name": "Masala Rice",
+    "ingredients": [
+      "rice",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "steps": "Cook rice with sautéed masala for flavor."
+  },
+  {
+    "name": "Smashed Potato",
+    "ingredients": [
+      "potato",
+      "butter",
+      "salt",
+      "herbs"
+    ],
+    "steps": "Boil potatoes, smash, bake with butter and herbs."
+  },
+  {
+    "name": "Chickpea Salad",
+    "ingredients": [
+      "chickpeas",
+      "tomato",
+      "onion",
+      "lemon"
+    ],
+    "steps": "Mix chickpeas with chopped veggies and lemon dressing."
+  },
+  {
+    "name": "Banana Pancake",
+    "ingredients": [
+      "banana",
+      "egg",
+      "flour"
+    ],
+    "steps": "Mix mashed banana with egg and flour, fry small pancakes."
+  },
+  {
+    "name": "Tomato Rice",
+    "ingredients": [
+      "rice",
+      "tomato",
+      "onion",
+      "spices"
+    ],
+    "steps": "Cook rice with tomato masala."
+  },
+  {
+    "name": "Yogurt Parfait",
+    "ingredients": [
+      "yogurt",
+      "fruit",
+      "honey"
+    ],
+    "steps": "Layer yogurt, fruit and honey in a glass."
+  },
+  {
+    "name": "Bean Burrito",
+    "ingredients": [
+      "tortilla",
+      "beans",
+      "cheese",
+      "salsa"
+    ],
+    "steps": "Fill tortilla with beans, cheese and salsa, roll up."
+  },
+  {
+    "name": "Egg Fried Rice",
+    "ingredients": [
+      "rice",
+      "egg",
+      "onion",
+      "soy sauce"
+    ],
+    "steps": "Fry egg, add rice and soy sauce, toss well."
+  },
+  {
+    "name": "Stovetop Mac and Cheese",
+    "ingredients": [
+      "pasta",
+      "cheddar",
+      "milk",
+      "butter"
+    ],
+    "steps": "Cook pasta, make cheese sauce and combine."
+  },
+  {
+    "name": "Tomato Bruschetta",
+    "ingredients": [
+      "bread",
+      "tomato",
+      "basil",
+      "garlic"
+    ],
+    "steps": "Top toasted bread with tomato, basil and garlic."
+  },
+  {
+    "name": "Cucumber Raita",
+    "ingredients": [
+      "cucumber",
+      "yogurt",
+      "salt"
+    ],
+    "steps": "Mix grated cucumber with yogurt and salt."
+  },
+  {
+    "name": "Spinach Scramble",
+    "ingredients": [
+      "egg",
+      "spinach",
+      "onion",
+      "salt"
+    ],
+    "steps": "Scramble eggs with wilted spinach and onions."
+  },
+  {
+    "name": "Peanut Butter Banana Sandwich",
+    "ingredients": [
+      "bread",
+      "peanut butter",
+      "banana"
+    ],
+    "steps": "Spread peanut butter, add sliced banana, close sandwich."
+  },
+  {
+    "name": "Aloo Tikki",
+    "ingredients": [
+      "potato",
+      "peas",
+      "spices"
+    ],
+    "steps": "Mash potatoes with spices, form patties and shallow fry."
+  },
+  {
+    "name": "Mushroom Toast",
+    "ingredients": [
+      "bread",
+      "mushroom",
+      "butter",
+      "garlic"
+    ],
+    "steps": "Sauté mushrooms with garlic, pile on toast."
+  },
+  {
+    "name": "Garlic Noodles",
+    "ingredients": [
+      "noodles",
+      "garlic",
+      "butter",
+      "soy sauce"
+    ],
+    "steps": "Toss noodles with garlic butter and soy."
+  },
+  {
+    "name": "Vegetable Soup",
+    "ingredients": [
+      "carrot",
+      "potato",
+      "onion",
+      "salt"
+    ],
+    "steps": "Simmer vegetables until tender and season."
+  },
+  {
+    "name": "Avocado Toast",
+    "ingredients": [
+      "bread",
+      "avocado",
+      "salt",
+      "pepper"
+    ],
+    "steps": "Mash avocado, spread on toast, season."
+  },
+  {
+    "name": "Paneer Bhurji",
+    "ingredients": [
+      "paneer",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "steps": "Crumble paneer and cook with masala."
+  },
+  {
+    "name": "Lentil Soup",
+    "ingredients": [
+      "lentils",
+      "onion",
+      "garlic",
+      "spices"
+    ],
+    "steps": "Cook lentils with aromatics and seasonings."
+  },
+  {
+    "name": "Quesadilla",
+    "ingredients": [
+      "tortilla",
+      "cheese",
+      "beans"
+    ],
+    "steps": "Fill tortilla with cheese, fold and toast."
+  },
+  {
+    "name": "Veggie Omelette",
+    "ingredients": [
+      "egg",
+      "bell pepper",
+      "onion",
+      "salt"
+    ],
+    "steps": "Beat eggs, add veggies, cook until done."
+  },
+  {
+    "name": "Simple Salad",
+    "ingredients": [
+      "lettuce",
+      "tomato",
+      "cucumber",
+      "dressing"
+    ],
+    "steps": "Toss greens and veggies with dressing."
+  },
+  {
+    "name": "Peanut Noodles",
+    "ingredients": [
+      "noodles",
+      "peanut butter",
+      "soy sauce"
+    ],
+    "steps": "Make peanut sauce and toss with noodles."
+  },
+  {
+    "name": "French Toast",
+    "ingredients": [
+      "bread",
+      "egg",
+      "milk",
+      "cinnamon"
+    ],
+    "steps": "Dip bread in egg milk mixture and fry."
+  },
+  {
+    "name": "Sambar Rice",
+    "ingredients": [
+      "rice",
+      "lentils",
+      "sambar powder",
+      "vegetables"
+    ],
+    "steps": "Cook sambar and pour over rice."
+  },
+  {
+    "name": "Corn Salad",
+    "ingredients": [
+      "corn",
+      "onion",
+      "lime",
+      "cilantro"
+    ],
+    "steps": "Mix corn with chopped onion and lime juice."
+  },
+  {
+    "name": "Egg Curry",
+    "ingredients": [
+      "egg",
+      "tomato",
+      "onion",
+      "spices"
+    ],
+    "steps": "Cook boiled eggs in tomato-onion gravy."
+  },
+  {
+    "name": "Chicken Fried Rice",
+    "ingredients": [
+      "rice",
+      "chicken",
+      "egg",
+      "soy sauce"
+    ],
+    "steps": "Stir fry chicken and mix with rice and egg."
+  },
+  {
+    "name": "Garlic Bread",
+    "ingredients": [
+      "bread",
+      "garlic",
+      "butter"
+    ],
+    "steps": "Spread garlic butter on bread and bake."
+  },
+  {
+    "name": "Egg Salad",
+    "ingredients": [
+      "egg",
+      "mayonnaise",
+      "salt",
+      "pepper"
+    ],
+    "steps": "Chop boiled eggs and mix with mayo and seasoning."
+  },
+  {
+    "name": "Tomato Chutney",
+    "ingredients": [
+      "tomato",
+      "chili",
+      "salt"
+    ],
+    "steps": "Cook tomatoes with chili and blend to chutney."
+  },
+  {
+    "name": "Veggie Wrap",
+    "ingredients": [
+      "tortilla",
+      "lettuce",
+      "tomato",
+      "cheese"
+    ],
+    "steps": "Assemble veggies in tortilla and wrap."
+  },
+  {
+    "name": "Schezwan Noodles",
+    "ingredients": [
+      "noodles",
+      "bell pepper",
+      "schezwan sauce"
+    ],
+    "steps": "Stir fry vegetables with schezwan sauce and noodles."
+  },
+  {
+    "name": "Rava Upma",
+    "ingredients": [
+      "rava",
+      "mustard seeds",
+      "onion",
+      "chili"
+    ],
+    "steps": "Roast rava and cook with tempered spices."
+  },
+  {
+    "name": "Baked Potato",
+    "ingredients": [
+      "potato",
+      "butter",
+      "salt"
+    ],
+    "steps": "Bake potato until tender and top with butter."
+  },
+  {
+    "name": "Cabbage Sabzi",
+    "ingredients": [
+      "cabbage",
+      "mustard seeds",
+      "spices"
+    ],
+    "steps": "Cook shredded cabbage with tempering and spices."
+  },
+  {
+    "name": "Mashed Peas",
+    "ingredients": [
+      "peas",
+      "butter",
+      "salt"
+    ],
+    "steps": "Boil peas and mash with butter and salt."
+  },
+  {
+    "name": "Spinach Dal",
+    "ingredients": [
+      "spinach",
+      "lentils",
+      "garlic"
+    ],
+    "steps": "Cook lentils and add sautéed spinach."
+  },
+  {
+    "name": "Egg Bhurji",
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "steps": "Scramble eggs with masala and serve."
+  },
+  {
+    "name": "Coconut Rice",
+    "ingredients": [
+      "rice",
+      "coconut",
+      "mustard seeds"
+    ],
+    "steps": "Mix grated coconut with cooked rice and tempering."
+  },
+  {
+    "name": "Mango Lassi",
+    "ingredients": [
+      "mango",
+      "yogurt",
+      "sugar"
+    ],
+    "steps": "Blend mango with yogurt and sugar."
+  },
+  {
+    "name": "Tomato Omelette",
+    "ingredients": [
+      "egg",
+      "tomato",
+      "onion"
+    ],
+    "steps": "Beat eggs with tomato and onion, cook like omelette."
+  },
+  {
+    "name": "Pancake Mix",
+    "ingredients": [
+      "flour",
+      "milk",
+      "egg"
+    ],
+    "steps": "Mix batter and fry pancakes."
+  },
+  {
+    "name": "Nut Butter Toast",
+    "ingredients": [
+      "bread",
+      "nut butter",
+      "honey"
+    ],
+    "steps": "Spread nut butter and honey on toast."
+  },
+  {
+    "name": "Rice Kheer",
+    "ingredients": [
+      "rice",
+      "milk",
+      "sugar"
+    ],
+    "steps": "Cook rice in milk with sugar until thick."
+  },
+  {
+    "name": "Lemon Rice",
+    "ingredients": [
+      "rice",
+      "lemon",
+      "peanuts",
+      "mustard seeds"
+    ],
+    "steps": "Toss rice with lemon, peanuts and tempering."
+  },
+  {
+    "name": "Vegetable Pulao",
+    "ingredients": [
+      "rice",
+      "mixed vegetables",
+      "spices"
+    ],
+    "steps": "Cook rice with vegetables and mild spices."
+  },
+  {
+    "name": "Oatmeal",
+    "ingredients": [
+      "oats",
+      "milk",
+      "sugar"
+    ],
+    "steps": "Cook oats in milk and sweeten to taste."
+  },
+  {
+    "name": "Bean Salad Sandwich",
+    "ingredients": [
+      "bread",
+      "beans",
+      "mayonnaise"
+    ],
+    "steps": "Crush beans, mix with mayo and spread on bread."
+  },
+  {
+    "name": "Curry Toast",
+    "ingredients": [
+      "bread",
+      "leftover curry"
+    ],
+    "steps": "Top toasted bread with leftover curry and serve."
+  },
+  {
+    "name": "Veggie Quesadilla",
+    "ingredients": [
+      "tortilla",
+      "cheese",
+      "vegetables"
+    ],
+    "steps": "Fill tortilla with vegetables and cheese, cook until golden."
+  },
+  {
+    "name": "Simple Stir Fry Noodles",
+    "ingredients": [
+      "noodles",
+      "vegetables",
+      "soy sauce"
+    ],
+    "steps": "Stir fry vegetables and toss with cooked noodles."
+  },
+  {
+    "name": "Egg Sandwich",
+    "ingredients": [
+      "bread",
+      "egg",
+      "mayonnaise"
+    ],
+    "steps": "Slice boiled eggs, mix with mayo and make sandwich."
+  },
+  {
+    "name": "Tomato Pasta",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "garlic"
+    ],
+    "steps": "Cook pasta and toss with tomato garlic sauce."
+  },
+  {
+    "name": "Chili Toast",
+    "ingredients": [
+      "bread",
+      "chilies",
+      "butter"
+    ],
+    "steps": "Spread chili butter on toast and bake."
+  },
+  {
+    "name": "Cornflakes Snack",
+    "ingredients": [
+      "cornflakes",
+      "butter",
+      "sugar"
+    ],
+    "steps": "Toss cornflakes with melted butter and sugar and bake."
+  },
+  {
+    "name": "Veg Pakora",
+    "ingredients": [
+      "gram flour",
+      "vegetables",
+      "spices"
+    ],
+    "steps": "Mix vegetables in batter and deep fry."
+  },
+  {
+    "name": "Cereal Bowl",
+    "ingredients": [
+      "cereal",
+      "milk",
+      "fruit"
+    ],
+    "steps": "Combine cereal, milk and sliced fruit."
+  },
+  {
+    "name": "Egg Curry Toast",
+    "ingredients": [
+      "bread",
+      "egg",
+      "curry"
+    ],
+    "steps": "Top toast with egg and curry for a quick bite."
+  },
+  {
+    "name": "Simple Dal",
+    "ingredients": [
+      "lentils",
+      "turmeric",
+      "salt"
+    ],
+    "steps": "Cook lentils with water and seasoning."
+  },
+  {
+    "name": "Veggie Fried Rice",
+    "ingredients": [
+      "rice",
+      "mixed vegetables",
+      "soy sauce"
+    ],
+    "steps": "Fry veggies then add rice and soy sauce."
+  },
+  {
+    "name": "Hot Milk",
+    "ingredients": [
+      "milk",
+      "sugar",
+      "cardamom"
+    ],
+    "steps": "Warm milk with sugar and cardamom."
+  },
+  {
+    "name": "Simple Pasta Salad",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "olive oil"
+    ],
+    "steps": "Toss cooked pasta with chopped tomato and olive oil."
+  },
+  {
+    "name": "Crispy Bread",
+    "ingredients": [
+      "bread",
+      "oil",
+      "salt"
+    ],
+    "steps": "Fry bread slices until crisp and season."
+  },
+  {
+    "name": "Mango Salad",
+    "ingredients": [
+      "mango",
+      "onion",
+      "lime"
+    ],
+    "steps": "Mix chopped mango with onion and lime."
+  },
+  {
+    "name": "Cheese Ball",
+    "ingredients": [
+      "cheese",
+      "breadcrumbs",
+      "egg"
+    ],
+    "steps": "Form cheese mixture into balls and fry."
+  },
+  {
+    "name": "Raita",
+    "ingredients": [
+      "yogurt",
+      "cucumber",
+      "salt"
+    ],
+    "steps": "Mix grated cucumber into yogurt with salt."
+  },
+  {
+    "name": "Grilled Veg Skewers",
+    "ingredients": [
+      "bell pepper",
+      "onion",
+      "mushroom",
+      "olive oil"
+    ],
+    "steps": "Skewer vegetables, brush with oil and grill until charred."
+  },
+  {
+    "name": "Stuffed Paratha",
+    "ingredients": [
+      "flour",
+      "potato",
+      "spices"
+    ],
+    "steps": "Make dough, stuff with spiced potato, roll and cook on tawa."
+  },
+  {
+    "name": "Leftover Pizza Toast",
+    "ingredients": [
+      "bread",
+      "cheese",
+      "leftover veggies",
+      "tomato sauce"
+    ],
+    "steps": "Top bread with sauce, veggies and cheese, bake until melted."
+  },
+  {
+    "name": "Spinach Smoothie",
+    "ingredients": [
+      "spinach",
+      "banana",
+      "milk"
+    ],
+    "steps": "Blend spinach with banana and milk until smooth."
+  },
+  {
+    "name": "Quick Samosa Filling",
+    "ingredients": [
+      "potato",
+      "peas",
+      "spices"
+    ],
+    "steps": "Cook and mash potato with peas and spices; use as filling."
+  },
+  {
+    "name": "Beetroot Salad",
+    "ingredients": [
+      "beetroot",
+      "onion",
+      "lemon"
+    ],
+    "steps": "Grate beetroot, toss with onion and lemon juice."
+  },
+  {
+    "name": "Apple Compote",
+    "ingredients": [
+      "apple",
+      "sugar",
+      "cinnamon"
+    ],
+    "steps": "Simmer apples with sugar and cinnamon until soft."
+  },
+  {
+    "name": "Chocolate Mug Cake",
+    "ingredients": [
+      "flour",
+      "cocoa",
+      "egg",
+      "sugar"
+    ],
+    "steps": "Mix in mug and microwave for 1-2 minutes."
+  },
+  {
+    "name": "Honey Garlic Chicken",
+    "ingredients": [
+      "chicken",
+      "honey",
+      "garlic"
+    ],
+    "steps": "Sauté chicken, glaze with honey garlic sauce."
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "ingredients": [
+      "tofu",
+      "soy sauce",
+      "vegetables"
+    ],
+    "steps": "Stir fry tofu and vegetables with soy sauce."
+  },
+  {
+    "name": "Cottage Cheese Sandwich",
+    "ingredients": [
+      "bread",
+      "cottage cheese",
+      "herbs"
+    ],
+    "steps": "Mix cottage cheese with herbs and spread on bread."
+  },
+  {
+    "name": "Lentil Pancake",
+    "ingredients": [
+      "lentil batter",
+      "spices"
+    ],
+    "steps": "Spread batter thin on a pan and cook both sides."
+  },
+  {
+    "name": "Salsa Dip",
+    "ingredients": [
+      "tomato",
+      "onion",
+      "cilantro",
+      "lime"
+    ],
+    "steps": "Chop ingredients and mix with lime juice."
+  },
+  {
+    "name": "Pesto Pasta",
+    "ingredients": [
+      "pasta",
+      "basil",
+      "olive oil",
+      "nuts"
+    ],
+    "steps": "Toss pasta with blended basil pesto."
+  },
+  {
+    "name": "Herb Yogurt Dip",
+    "ingredients": [
+      "yogurt",
+      "herbs",
+      "salt"
+    ],
+    "steps": "Mix chopped herbs with yogurt and seasoning."
+  },
+  {
+    "name": "Sweet Potato Mash",
+    "ingredients": [
+      "sweet potato",
+      "butter",
+      "salt"
+    ],
+    "steps": "Boil and mash sweet potatoes with butter."
+  },
+  {
+    "name": "Baked Beans on Toast",
+    "ingredients": [
+      "bread",
+      "baked beans"
+    ],
+    "steps": "Heat beans and serve on buttered toast."
+  },
+  {
+    "name": "Quick Pickle",
+    "ingredients": [
+      "vegetable",
+      "vinegar",
+      "salt",
+      "sugar"
+    ],
+    "steps": "Mix sliced vegetable with vinegar, salt and sugar; let sit."
+  },
+  {
+    "name": "Herbed Rice",
+    "ingredients": [
+      "rice",
+      "butter",
+      "herbs"
+    ],
+    "steps": "Toss cooked rice with butter and mixed herbs."
+  },
+  {
+    "name": "Spicy Peanut Chutney",
+    "ingredients": [
+      "peanuts",
+      "chili",
+      "garlic"
+    ],
+    "steps": "Grind roasted peanuts with chili and garlic to a chutney."
+  },
+  {
+    "name": "Cinnamon Fruit Compote",
+    "ingredients": [
+      "mixed fruit",
+      "sugar",
+      "cinnamon"
+    ],
+    "steps": "Simmer fruit with sugar and cinnamon until thick."
+  }
+]
